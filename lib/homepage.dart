@@ -50,6 +50,7 @@ class HomePage extends StatelessWidget {
               ),
             ),
           ),
+          
           SizedBox(
             width: double.infinity,
             height: 200,
